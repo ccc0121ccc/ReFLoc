@@ -1,0 +1,6 @@
+numpy
+pandas
+scikit-learn
+torch>=2.2
+transformers>=4.40,<5
+sentencepiece
